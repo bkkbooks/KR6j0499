@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0499/v1
 canonical_location: https://kanripo.org/bkk/KR6j0499/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大使呪法經
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0499_000.yaml, hash: 'sha256:69a2246f13274a70b744acd55bd6aa407215ba5c260797cc5ebbae51fa6517a9'}
-  - {seq: 1, filename: KR6j0499_001.yaml, hash: 'sha256:436ddbfb6f1780d02917f0c80c59655fe844ab7a33c2939219e8e0a4206fac24'}
+  - {seq: 1, filename: KR6j0499_001.yaml, hash: 'sha256:b79e9fbb3054231ae321a7f4581ff27cb7df102c4ed96a35d4e05cd9dc199454'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0499_000.markers.yaml, hash: 'sha256:062506d91ffe6f08a2e09ac286e63347daeee1fdafe01bb8e5e49f57ce939e57'}
-  - {seq: 1, role: markers, filename: assets/KR6j0499_001.markers.yaml, hash: 'sha256:e9c29ff27d2a9460acc1b0718275ef37cc8aa6368c1d54470632b360297eff24'}
+  - {seq: 1, role: markers, filename: assets/KR6j0499_001.markers.yaml, hash: 'sha256:efbbe6508df454047238e3e82450d429c839502677cf36b329020aa2e2f7db0d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 大使呪法經
   type: juan
   level: 1
-hash: sha256:e679f2487244cd82b09efebf9fed29c5b4d1290d6256721d1fe50dad413fb486
+hash: sha256:d97ef5ccbd8b090bdfc1df50345967b15d66a5960e12fe2f732b7c298d119ecd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
